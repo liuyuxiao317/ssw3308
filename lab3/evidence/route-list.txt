@@ -1,0 +1,11 @@
+﻿
+  GET|HEAD  / ................................................................... events.index › EventController@index
+  GET|HEAD  events/{event} ........................................................ events.show › EventController@show
+  POST      registrations ......................................... registrations.store › RegistrationController@store
+  GET|HEAD  registrations/success ............................. registrations.success › RegistrationController@success
+  GET|HEAD  storage/{path} storage.local › vendor/laravel/framework/src/Illuminate/Filesystem/FilesystemServiceProvid…
+  PUT       storage/{path} storage.local.upload › vendor/laravel/framework/src/Illuminate/Filesystem/FilesystemServic…
+  GET|HEAD  up ........... vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php:219
+
+                                                                                                    Showing [7] routes
+

@@ -1,0 +1,46 @@
+/* Brand styles carried over from Lab 2 (Visual Styling).
+   Bootstrap utilities do the layout; this file only adds the brand colour,
+   focus visibility, the table scroll wrapper and the registration panel. */
+
+:root {
+    --brand-primary: #7a1f2b;
+}
+
+.navbar-campus {
+    background-color: var(--brand-primary);
+}
+
+.event-card {
+    transition: transform 0.2s ease-in-out;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+.nav-link:focus-visible {
+    outline: 3px solid var(--brand-primary);
+    outline-offset: 2px;
+}
+
+/* The schedule table is the only element allowed to scroll horizontally. */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+/* Keeps the photo at 600 px on desktop without overflowing narrow screens.
+   max-width alone would beat .img-fluid's 100% cap, so width is explicit. */
+.campus-photo {
+    width: 100%;
+    max-width: 600px;
+}
+
+#register {
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-radius: 0.5rem;
+}
