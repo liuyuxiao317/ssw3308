@@ -1,0 +1,76 @@
+﻿{
+  "results": {
+    "initial": {
+      "url": "/explorer",
+      "cards": 9,
+      "pageStatus": "Page 1 of 2 · 14 events",
+      "live": "14 events found. Page 1 of 2."
+    },
+    "search": {
+      "cards": 1,
+      "search": "?q=CTF",
+      "pageStatus": "Page 1 of 1 · 1 event"
+    },
+    "reset": {
+      "cards": 9,
+      "search": ""
+    },
+    "backForward": {
+      "afterBack": {
+        "search": "?q=CTF",
+        "cards": 1
+      },
+      "afterForward": {
+        "search": "",
+        "cards": 9
+      }
+    },
+    "select": {
+      "panelVisible": true,
+      "heading": "Register for Badminton Match",
+      "seats": "3 / 32 registered · 29 seats left"
+    },
+    "validation": {
+      "summaryVisible": true,
+      "focused": "registration-error-summary",
+      "messages": [
+        "The name field is required.",
+        "The email field is required.",
+        "The attendance mode field is required.",
+        "You must accept the terms before registering."
+      ],
+      "invalidFields": 4
+    },
+    "registration": {
+      "samePage": true,
+      "success": "Registration received for Badminton Match. 28 seats left.",
+      "seatsBefore": "3 / 32 registered · 29 seats left",
+      "seatsAfter": "4 / 32 registered · 28 seats left",
+      "cardSeats": "2026-11-01 10:00 · Sports Complex 4 / 32 registered · 28 seats left",
+      "errorSummary": false
+    },
+    "pagination": {
+      "pageStatus": "Page 2 of 2 · 14 events",
+      "cards": 5,
+      "search": "?page=2"
+    },
+    "failure": {
+      "errorVisible": true,
+      "retryVisible": true,
+      "message": "The event service is unavailable right now."
+    },
+    "retry": {
+      "cards": 9,
+      "errorGone": true
+    },
+    "zoom": {
+      "clientWidth": 625,
+      "scrollWidth": 625,
+      "horizontalOverflow": false
+    }
+  },
+  "consoleErrors": [
+    "log: Failed to load resource: the server responded with a status of 422 (Unprocessable Content)"
+  ],
+  "vueWarnings": []
+}

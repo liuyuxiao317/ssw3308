@@ -1,0 +1,32 @@
+﻿
+  GET|HEAD        / ............................................................. events.index › EventController@index
+  GET|HEAD        api/v1/events ................................... api.v1.events.index › Api\V1\EventController@index
+  POST            api/v1/events ................................... api.v1.events.store › Api\V1\EventController@store
+  GET|HEAD        api/v1/events/{event} ............................. api.v1.events.show › Api\V1\EventController@show
+  PUT|PATCH       api/v1/events/{event} ......................... api.v1.events.update › Api\V1\EventController@update
+  DELETE          api/v1/events/{event} ....................... api.v1.events.destroy › Api\V1\EventController@destroy
+  POST            api/v1/events/{event}/registrations api.v1.events.registrations.store › Api\V1\RegistrationControll…
+  POST            api/v1/login ............................................ api.v1.login › Api\V1\AuthController@login
+  POST            api/v1/logout ......................................... api.v1.logout › Api\V1\AuthController@logout
+  GET|HEAD        api/v1/me ..................................................... api.v1.me › Api\V1\AuthController@me
+  GET|HEAD        api/v1/registrations .............. api.v1.registrations.index › Api\V1\RegistrationController@index
+  GET|HEAD        api/v1/registrations/{registration} . api.v1.registrations.show › Api\V1\RegistrationController@show
+  POST            events ........................................................ events.store › EventController@store
+  GET|HEAD        events/create ............................................... events.create › EventController@create
+  PUT|PATCH       events/{event} .............................................. events.update › EventController@update
+  DELETE          events/{event} ............................................ events.destroy › EventController@destroy
+  GET|HEAD        events/{event} .................................................. events.show › EventController@show
+  GET|HEAD        events/{event}/availability ..................... events.availability › EventController@availability
+  GET|HEAD        events/{event}/edit ............................................. events.edit › EventController@edit
+  GET|HEAD        explorer ....................................................... explorer › EventController@explorer
+  GET|HEAD        login ................................................................ login › AuthController@create
+  POST            login ........................................................... login.store › AuthController@store
+  POST            logout ............................................................. logout › AuthController@destroy
+  POST            registrations ................................... registrations.store › RegistrationController@store
+  GET|HEAD        registrations/success ....................... registrations.success › RegistrationController@success
+  GET|HEAD        storage/{path} storage.local › vendor/laravel/framework/src/Illuminate/Filesystem/FilesystemService…
+  PUT             storage/{path} storage.local.upload › vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem…
+  GET|HEAD        up ..... vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php:219
+
+                                                                                                   Showing [28] routes
+

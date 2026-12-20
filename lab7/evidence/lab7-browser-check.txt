@@ -1,0 +1,51 @@
+﻿{
+  "results": {
+    "guest": {
+      "path": "/explorer",
+      "signin": true,
+      "authUser": null,
+      "cards": 9,
+      "notice": "Please sign in with a student account to register.",
+      "panelAfterClick": false
+    },
+    "afterStudentLogin": {
+      "path": "/explorer",
+      "authUser": "Signed in as Aina Rahman · student",
+      "signout": true,
+      "myRegistrations": 3
+    },
+    "studentRegistration": {
+      "panelVisible": true,
+      "identity": "Registering as Aina Rahman (student.a@example.test)",
+      "nameFieldHidden": true,
+      "success": "Registration received for AI Workshop. 37 seats left.",
+      "error": null,
+      "seats": "3 / 40 registered · 37 seats left",
+      "myRegistrations": 4
+    },
+    "logout": {
+      "signin": true,
+      "authUser": null
+    },
+    "organizer": {
+      "authUser": "Signed in as Organizer One · organizer",
+      "notice": "Only student accounts can register for events.",
+      "panelOpened": false,
+      "createPageStatus": 200,
+      "createPageHeading": true
+    },
+    "organizerHome": {
+      "editLinks": 9,
+      "addEvent": true
+    },
+    "nonOwner": {
+      "authUser": "Signed in as Organizer Two · organizer",
+      "editOwnedByOther": 403,
+      "editOwn": 200
+    }
+  },
+  "consoleErrors": [
+    "log: Failed to load resource: the server responded with a status of 403 (Forbidden)"
+  ],
+  "vueWarnings": []
+}

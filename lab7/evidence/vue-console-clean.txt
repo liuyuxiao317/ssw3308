@@ -1,0 +1,10 @@
+﻿{
+  "results": {
+    "clean": {
+      "cards": 5,
+      "pageStatus": "Page 2 of 2 · 14 events"
+    }
+  },
+  "consoleErrors": [],
+  "vueWarnings": []
+}

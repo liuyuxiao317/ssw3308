@@ -1,0 +1,16 @@
+﻿{
+  "results": {
+    "errorSummary": {
+      "url": "/events/2",
+      "hasSummary": true,
+      "focusedId": "error-summary",
+      "errors": [
+        "The name field is required.",
+        "The email field must be a valid email address.",
+        "The attendance mode field is required.",
+        "You must accept the terms before registering."
+      ]
+    }
+  },
+  "consoleErrors": []
+}

@@ -1,0 +1,30 @@
+﻿{
+  "results": {
+    "/": {
+      "ready": "complete",
+      "availability": null,
+      "filterStatus": "Showing all 9 events on this page."
+    },
+    "/events/2": {
+      "ready": "complete",
+      "availability": "24 of 24 seats left.",
+      "filterStatus": null
+    },
+    "/events/13": {
+      "ready": "complete",
+      "availability": "No seats left for this event.",
+      "filterStatus": null
+    },
+    "/?category=Sports": {
+      "ready": "complete",
+      "availability": null,
+      "filterStatus": "Showing all 3 events on this page."
+    },
+    "/?availability=full": {
+      "ready": "complete",
+      "availability": null,
+      "filterStatus": "Showing all 1 event on this page."
+    }
+  },
+  "consoleErrors": []
+}

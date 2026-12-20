@@ -1,0 +1,41 @@
+﻿{
+  "results": {
+    "list": {
+      "cards": 9,
+      "initialVisible": 9,
+      "initialStatus": "Showing all 9 events on this page.",
+      "afterSearch": 1,
+      "afterSearchStatus": "Showing 1 of 9 events on this page.",
+      "afterCategory": 2,
+      "afterFull": 0,
+      "afterReset": 9,
+      "jsDisabledFallback": true
+    },
+    "availability": {
+      "success": "24 of 24 seats left.",
+      "state": "success",
+      "notFound": "Could not load availability. Please try again.",
+      "notFoundState": "error",
+      "invalidJson": "Could not load availability. Please try again.",
+      "invalidJsonState": "error",
+      "recovered": "24 of 24 seats left.",
+      "recoveredState": "success"
+    },
+    "form": {
+      "nameCounter": "4 / 100 characters",
+      "emailHint": "Use a valid address, for example name@example.test.",
+      "emailInvalid": "true",
+      "physicalShown": true,
+      "onlineShown": true,
+      "physicalHidden": true,
+      "nativeConstraints": {
+        "required": true,
+        "maxlength": "100",
+        "type": "email"
+      }
+    }
+  },
+  "consoleErrors": [
+    "log: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}

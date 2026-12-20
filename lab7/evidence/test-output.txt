@@ -1,0 +1,74 @@
+﻿
+   PASS  Tests\Feature\Api\AccessMatrixTest
+  ✓ guest can read the list and a detail                                                                         1.36s  
+  ✓ guest is rejected from every protected endpoint with 401                                                     0.04s  
+  ✓ organizer owner can create update and delete their event                                                     0.05s  
+  ✓ organizer non owner cannot update or delete someone elses event                                              0.04s  
+  ✓ student cannot create update or delete events                                                                0.05s  
+  ✓ student can register themselves but not someone else                                                         0.05s  
+  ✓ organizer cannot register for an event                                                                       0.04s  
+  ✓ student sees only their own registrations                                                                    0.03s  
+  ✓ another students registration is forbidden                                                                   0.04s  
+  ✓ event owner organizer can view a registration for their event but other organizer cannot                     0.03s  
+
+   PASS  Tests\Feature\Api\AuthApiTest
+  ✓ login with valid credentials returns the user and authenticates                                              0.05s  
+  ✓ login regenerates the session id                                                                             0.05s  
+  ✓ wrong password and unknown email get the same message                                                        0.45s  
+  ✓ me requires authentication and returns the user when signed in                                               0.04s  
+  ✓ logout invalidates the session                                                                               0.03s  
+  ✓ web login form signs in and logout redirects home                                                            0.03s  
+  ✓ guests are redirected away from the web login page only when signed in                                       0.03s  
+
+   PASS  Tests\Feature\Api\EventApiTest
+  ✓ explorer page mounts the vue app with config                                                                 0.04s  
+  ✓ index returns a paginated collection                                                                         0.04s  
+  ✓ dates are iso 8601                                                                                           0.03s  
+  ✓ index applies search category and availability filters                                                       0.04s  
+  ✓ sort accepts allowlisted fields and rejects others                                                           0.04s  
+  ✓ show returns one event and 404 for unknown ids                                                               0.03s  
+  ✓ registration is created for the signed in student                                                            0.03s  
+  ✓ invalid registration returns 422 with field errors                                                           0.03s  
+  ✓ duplicate registration returns 409 conflict                                                                  0.03s  
+  ✓ full event returns 409 conflict                                                                              0.03s  
+
+   PASS  Tests\Feature\AvailabilityTest
+  ✓ availability endpoint returns counts                                                                         0.04s  
+  ✓ availability endpoint reports a full event                                                                   0.03s  
+  ✓ availability endpoint returns 404 for unknown event                                                          0.03s  
+  ✓ availability endpoint returns 404 for non numeric id                                                         0.03s  
+  ✓ index filters by category and availability                                                                   0.05s  
+
+   PASS  Tests\Feature\EventCrudTest
+  ✓ organizer can create an event                                                                                0.04s  
+  ✓ create rejects invalid input                                                                                 0.03s  
+  ✓ organizer can update an event                                                                                0.04s  
+  ✓ deleting an event removes its registrations                                                                  0.03s  
+  ✓ guest cannot create or change events                                                                         0.03s  
+  ✓ student cannot create or delete events                                                                       0.03s  
+  ✓ organizer cannot update or delete another organizers event                                                   0.03s  
+  ✓ index filters by status and search term                                                                      0.03s  
+  ✓ index paginates nine events per page                                                                         0.05s  
+
+   PASS  Tests\Feature\EventPageTest
+  ✓ event list returns ok                                                                                        0.04s  
+  ✓ known event detail returns ok                                                                                0.03s  
+  ✓ unknown event detail returns 404                                                                             0.03s  
+  ✓ non numeric event id returns 404                                                                             0.03s  
+  ✓ guest cannot register and is sent to login                                                                   0.04s  
+  ✓ guest sees a sign in prompt instead of the form                                                              0.03s  
+  ✓ organizer cannot register through the web form                                                               0.03s  
+  ✓ invalid registration redirects back with errors                                                              0.03s  
+  ✓ valid registration reaches confirmation page                                                                 0.03s  
+  ✓ a tampered name and email are ignored and the account identity is used                                       0.03s  
+  ✓ user input is escaped on confirmation page                                                                   0.03s  
+
+   PASS  Tests\Feature\RegistrationIntegrityTest
+  ✓ duplicate registration is rejected                                                                           0.06s  
+  ✓ registration is rejected when the event is full                                                              0.04s  
+  ✓ the last seat is not oversold by two parallel requests                                                       0.03s  
+  ✓ transaction rolls back when a later step fails                                                               0.03s  
+
+  Tests:    56 passed (294 assertions)
+  Duration: 3.90s
+

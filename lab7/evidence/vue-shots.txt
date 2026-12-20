@@ -1,0 +1,7 @@
+﻿{
+  "results": {
+    "shots": 2
+  },
+  "consoleErrors": [],
+  "vueWarnings": []
+}
