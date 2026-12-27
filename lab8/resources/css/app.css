@@ -1,0 +1,73 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* Brand styles carried over from Lab 2. Bootstrap utilities do the layout;
+   this file only adds the brand colour, focus visibility, the table scroll
+   wrapper, the photo width and the small JS state hooks. */
+
+:root {
+    --brand-primary: #7a1f2b;
+}
+
+.navbar-campus {
+    background-color: var(--brand-primary);
+}
+
+.event-card {
+    transition: transform 0.2s ease-in-out;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+.nav-link:focus-visible {
+    outline: 3px solid var(--brand-primary);
+    outline-offset: 2px;
+}
+
+/* The schedule table is the only element allowed to scroll horizontally. */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+/* Keeps the photo at 600 px on desktop without overflowing narrow screens. */
+.campus-photo {
+    width: 100%;
+    max-width: 600px;
+}
+
+#register {
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-radius: 0.5rem;
+}
+
+/* Client-side filtering hides cards with the hidden attribute. */
+[data-event-card][hidden] {
+    display: none !important;
+}
+
+/* Availability widget states (JS sets data-state on the status element). */
+[data-availability-status][data-state='loading'] {
+    color: #6c757d;
+}
+
+[data-availability-status][data-state='success'] {
+    color: #198754;
+}
+
+[data-availability-status][data-state='empty'] {
+    color: #b02a37;
+}
+
+[data-availability-status][data-state='error'] {
+    color: #b02a37;
+}
+
+[data-availability-status][data-state='error']::before {
+    content: '⚠ ';
+}
